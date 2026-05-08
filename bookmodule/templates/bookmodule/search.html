@@ -1,0 +1,22 @@
+{% extends "layouts/base.html" %}
+{% block title %}Search{% endblock %}
+
+{% block content %}
+
+<form method="post">
+    {% csrf_token %}
+
+    <label>Keywords:</label>
+    <input type="text" name="keyword">
+    <br><br>
+
+    <label>Search in:</label>
+    <input type="checkbox" name="option1"> Title
+    <input type="checkbox" name="option2"> Author
+    <br><br>
+
+    <button type="submit">Search</button>
+
+</form>
+
+{% endblock %}

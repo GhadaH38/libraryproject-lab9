@@ -1,0 +1,23 @@
+{% extends "layouts/base.html" %}
+{% block title %}Lab 8 Task 7{% endblock %}
+
+{% block content %}
+<h1>Lab 8 - Task 7 Results</h1>
+
+{% if data %}
+<table border="1" cellpadding="8" cellspacing="0">
+    <tr>
+        <th>City</th>
+        <th>Number of Students</th>
+    </tr>
+    {% for item in data %}
+    <tr>
+        <td>{{ item.address__city }}</td>
+        <td>{{ item.count }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% else %}
+<p>No data found.</p>
+{% endif %}
+{% endblock %}

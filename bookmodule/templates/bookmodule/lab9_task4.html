@@ -1,0 +1,23 @@
+{% extends "layouts/base.html" %}
+{% block title %}Lab 9 Task 4{% endblock %}
+
+{% block content %}
+<h1>Lab 9 - Task 4 Results</h1>
+
+<table border="1" cellpadding="8" cellspacing="0">
+    <tr>
+        <th>Publisher</th>
+        <th>Average Price</th>
+        <th>Minimum Price</th>
+        <th>Maximum Price</th>
+    </tr>
+    {% for publisher in publishers %}
+    <tr>
+        <td>{{ publisher.name }}</td>
+        <td>{{ publisher.avg_price|floatformat:2 }}</td>
+        <td>{{ publisher.min_price }}</td>
+        <td>{{ publisher.max_price }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

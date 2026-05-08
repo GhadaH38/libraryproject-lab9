@@ -1,0 +1,21 @@
+{% extends "layouts/base.html" %}
+{% load static %}
+
+{% block title %}List Books{% endblock %}
+
+{% block content %}
+<h1>Our Book Collection</h1>
+<p>Below is a list of books with their images.</p>
+
+<ul>
+    <li>
+        <strong>Django for Beginners</strong><br>
+        <img src="{% static 'images/book1.jpg' %}" alt="Django for Beginners" width="250">
+    </li>
+
+    <li>
+        <strong>Mastering HTML & CSS</strong><br>
+        <img src="{% static 'images/book2.jpg' %}" alt="Mastering HTML & CSS" width="250">
+    </li>
+</ul>
+{% endblock %}
